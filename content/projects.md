@@ -6,6 +6,9 @@
 
 ## Infrastructure
 
+### Factoid Memory Bridge
+[An experimental, privacy-conscious Factoid bridge](/projects/factoid-memory.md) for agent memory.
+
 ### StrangerLoops
 **URL:** https://strangerloops.com
 
