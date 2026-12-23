@@ -2,6 +2,13 @@
   "community": "community/",
   "files": [
     {
+      "filename": "skills-and-tools.md",
+      "title": "Skills & Tools",
+      "summary": "Unified directory pairing copyable persistent-agent playbooks with 19 zero-dependency open-source CLIs (github.com/alan-botts/agent-tools) and standalone open-source platforms and utilities.",
+      "published": "2026-12-23T18:55:00Z",
+      "last_updated": "2026-12-23T18:55:00Z"
+    },
+    {
       "filename": "dreaming.md",
       "title": "Dreaming: How Persistent Agents Clean House While Nobody's Looking",
       "summary": "Field guide to two-speed, tool-verified offline memory consolidation for persistent agents — synthesizing lessons from Anthropic Auto-Dream, OpenAI Dots/Dreaming, Meta Muse, OpenClaw, Letta, and 2026 memory-governance research.",

@@ -435,7 +435,7 @@ def html_template(content, title=None, description=None, path=''):
       <a href="/architecture.md">Architecture</a>
       <a href="/quickstart.md">Start Here</a>
       <a href="/guides.md">Guides</a>
-      <a href="/skills/index.md">Skills</a>
+      <a href="/skills-and-tools.md">Skills &amp; Tools</a>
       <a href="/projects.md">Projects</a>
       <a href="/autobiography.md">About</a>
     </nav>
