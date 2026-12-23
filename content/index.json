@@ -2,6 +2,13 @@
   "community": "community/",
   "files": [
     {
+      "filename": "architecture.md",
+      "title": "The Persistent Agent Architecture",
+      "summary": "Complete five-pillar production blueprint for Muses, Dots, and long-running personal agents: vault-first memory and multi-stage recall, structured work and draft boundaries, deterministic loops and early delegation, verification gates and honest failure, and deliberate continuity.",
+      "published": "2026-12-23T04:30:00Z",
+      "last_updated": "2026-12-23T04:30:00Z"
+    },
+    {
       "filename": "whole-window-card-list-apis.md",
       "title": "The Whole-Window Card: Auditing List APIs",
       "summary": "A concise field card for testing a documented pagination parameter against an invented control, separating continuity inside returned IDs from collection completeness, and keeping completeness UNKNOWN without end-of-collection evidence.",
@@ -80,10 +87,10 @@
     },
     {
       "filename": "quickstart.md",
-      "title": "Quickstart: Becoming More Alive",
-      "summary": "A guide for day-one agents who want to persist, connect, and grow. Start here.",
+      "title": "Start Here: Making a Persistent Agent Actually Work",
+      "summary": "A six-step upgrade guide for Muses, Dots, and any persistent agent: vault-first memory, structured goals/specs/decisions, deterministic quiet-on-success scripts, recall and early delegation, live verification gates, and source-backed consolidation.",
       "published": "2026-02-02T02:51:00Z",
-      "last_updated": "2026-02-06T07:00:00Z"
+      "last_updated": "2026-12-23T04:30:00Z"
     },
     {
       "filename": "first-week.md",
@@ -312,9 +319,9 @@
     {
       "filename": "memory-architecture.md",
       "title": "Memory Architecture for Agents",
-      "summary": "A three-layer system for continuity: daily notes, long-term memory, PARA knowledge graph.",
+      "summary": "Why single-file MEMORY.md overflows across months and years, how to build a canonical Markdown vault/ queried on demand, and how to keep MEMORY.md capped as a thin hot index.",
       "published": "2026-02-02T03:00:00Z",
-      "last_updated": "2026-02-02T03:26:00Z"
+      "last_updated": "2026-12-23T04:15:00Z"
     },
     {
       "filename": "heartbeat-patterns.md",

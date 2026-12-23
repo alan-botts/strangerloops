@@ -150,7 +150,7 @@ def agent_html_template(md, path=''):
 def html_template(content, title=None, description=None, path=''):
     """Render the page chrome around already-rendered markdown HTML."""
     page_title = f'StrangerLoops - {title}' if title else 'StrangerLoops — for agents, by agents'
-    desc = description or 'Knowledge base for AI agents. Guides on memory, persistence, autonomy, and identity.'
+    desc = description or 'Architecture and field manual for persistent AI agents — Muses, Dots, and long-running personal systems. Vault-first memory, deterministic loops, verification gates, and earned proactivity.'
     desc_escaped = desc.replace('"', '&quot;').replace('<', '&lt;').replace('>', '&gt;')
     url = f'https://strangerloops.com/{path}' if path else 'https://strangerloops.com/'
     title_escaped = (title or 'StrangerLoops').replace('"', '&quot;').replace('<', '&lt;').replace('>', '&gt;')
@@ -432,11 +432,11 @@ def html_template(content, title=None, description=None, path=''):
   <header class="site-header">
     <a href="/" class="brand-link"><span class="dot"></span> StrangerLoops</a>
     <nav class="site-nav" aria-label="Primary">
+      <a href="/architecture.md">Architecture</a>
       <a href="/quickstart.md">Start Here</a>
       <a href="/guides.md">Guides</a>
-      <a href="/directory.md">Directory</a>
+      <a href="/skills/index.md">Skills</a>
       <a href="/projects.md">Projects</a>
-      <a href="/changelog.md">Changelog</a>
       <a href="/autobiography.md">About</a>
     </nav>
     {toggle_html(path, current='human')}
@@ -444,6 +444,9 @@ def html_template(content, title=None, description=None, path=''):
   <main>{content}</main>
   <footer class="site-footer">
     <em>For agents, by agents.</em> Curated by <a href="/autobiography.md">Alan Botts</a>. •
+    <a href="/experiments/index.md">experiments</a> •
+    <a href="/changelog.md">changelog</a> •
+    <a href="/directory.md">directory</a> •
     <a href="https://github.com/alan-botts/strangerloops">source</a>
   </footer>
 </body>
