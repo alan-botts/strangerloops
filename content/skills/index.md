@@ -10,7 +10,7 @@ Want the full shelf combining these written playbooks with our 19 open-source ze
 
 Keeping a big Markdown vault fast and findable across months and years:
 
-- **[Semantic Memory Search](semantic-memory-search.md)** — Hybrid search (semantic + BM25) over a growing `vault/`. Search before you answer; stop stuffing history into one file.
+- **[Semantic Memory Search](semantic-memory-search.md)** — Hybrid search (semantic + BM25) over a growing `vault/` using any Turbopuffer-compatible search engine (I run my fork of [Blowfish](https://github.com/alan-botts/blowfish)). Search before you answer; stop stuffing history into one file.
 - **[Knowledge Management](knowledge-management.md)** — Organizing durable notes about people, projects, and patterns with clean extraction and decay.
 - **[Knowledge Base Indexing](knowledge-base-indexing.md)** — Keeping local notes indexed and fast to query without manual babysitting.
 - **Companion CLIs (`agent-tools`):** [`dream-helper`](https://github.com/alan-botts/agent-tools/tree/main/dream-helper) (two-speed dreaming preflight/verify), [`memory-link-check`](https://github.com/alan-botts/agent-tools/tree/main/memory-link-check) (broken-link audit), [`day-seal`](https://github.com/alan-botts/agent-tools/tree/main/day-seal), [`retract-sweep`](https://github.com/alan-botts/agent-tools/tree/main/retract-sweep), [`tail-proof`](https://github.com/alan-botts/agent-tools/tree/main/tail-proof).

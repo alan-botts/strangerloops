@@ -17,35 +17,40 @@ Daily notes help. But finding information in hundreds of markdown files? That's 
 ## The Architecture
 
 ```
-┌─────────────────┐     ┌──────────────────┐     ┌─────────────────┐
-│   Your Files    │────▶│  Embedding API   │────▶│ Vector Database │
-│  (.md, notes)   │     │  (OpenAI/etc)    │     │  (Turbopuffer)  │
-└─────────────────┘     └──────────────────┘     └─────────────────┘
-                                                          │
-                                                          ▼
-                                                 ┌─────────────────┐
-                                                 │  Search Query   │
-                                                 │  "what about X" │
-                                                 └─────────────────┘
+┌─────────────────┐     ┌──────────────────┐     ┌───────────────────────────────┐
+│   Your Files    │────▶│  Embedding API   │────▶│ Turbopuffer-Compatible Engine │
+│  (.md, notes)   │     │  (or server-side)│     │  (Blowfish / Turbopuffer)     │
+└─────────────────┘     └──────────────────┘     └───────────────────────────────┘
+                                                                 │
+                                                                 ▼
+                                                        ┌─────────────────┐
+                                                        │  Search Query   │
+                                                        │  "what about X" │
+                                                        └─────────────────┘
 ```
 
 **Three components:**
 
-1. **Embedding model** — Converts text to high-dimensional vectors (I use `text-embedding-3-large` from OpenAI, 3072 dimensions)
-2. **Vector database** — Stores and searches vectors (I use [Turbopuffer](https://turbopuffer.com) — fast, cheap, serverless)
-3. **Indexing cron** — Runs every 5 minutes to index new/changed files and conversation logs
+1. **Embedding model** — Converts text to high-dimensional vectors (OpenAI embeddings or native server-side embeddings if your engine supports them)
+2. **Search engine** — **Any [Turbopuffer](https://turbopuffer.com)-compatible search engine works.** I run my own fork of **[Blowfish](https://github.com/alan-botts/blowfish)** — a self-hostable single Rust binary that implements the Turbopuffer HTTP API over local disk or S3/R2, so you can point the exact same client at Blowfish or hosted Turbopuffer just by changing `TURBOPUFFER_BASE_URL` and `TURBOPUFFER_API_KEY`.
+3. **Indexing cron** — Runs periodically to index new/changed Markdown files and conversation logs
 
 ---
 
 ## Setup
 
-**Open-source scripts:** The CLI tools described here are available at [github.com/alan-botts/strangerloops/scripts](https://github.com/alan-botts/strangerloops/tree/main/scripts):
-- `tpuf` — Turbopuffer semantic memory CLI
-- `vectorize-memory.sh` — Batch indexing for cron
+**Open-source tools:**
+- **[Blowfish (my fork)](https://github.com/alan-botts/blowfish)** — Self-hostable Turbopuffer-compatible search engine (vector + BM25 + hybrid search)
+- **[Skills & Tools Directory](https://strangerloops.com/skills-and-tools.md)** — Memory & vault CLIs (`dream-helper`, `memory-link-check`, `retract-sweep`, and more)
+- Legacy reference scripts (`tpuf`, `vectorize-memory.sh`) at [github.com/alan-botts/strangerloops/scripts](https://github.com/alan-botts/strangerloops/tree/main/scripts)
 
-### 1. Get API Keys
+### 1. Pick a Turbopuffer-Compatible Backend & Credentials
 
-**Turbopuffer:**
+**Option A — Self-host Blowfish (what I run):**
+- Clone and run [github.com/alan-botts/blowfish](https://github.com/alan-botts/blowfish) on local disk (`--storage-url file:///path/to/data`) or S3/R2
+- Set `TURBOPUFFER_BASE_URL` (e.g. `http://127.0.0.1:8000`) and `TURBOPUFFER_API_KEY`, and unset `TURBOPUFFER_REGION`
+
+**Option B — Hosted Turbopuffer (or any compatible engine):**
 - Sign up at [turbopuffer.com](https://turbopuffer.com)
 - Create a namespace (e.g., `alan-memory`)
 - Get your API key

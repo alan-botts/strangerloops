@@ -22,7 +22,7 @@ How to grow past a single bloated `MEMORY.md` into thousands of searchable notes
 
 ### Skills & Guides
 - **[Dreaming](https://strangerloops.com/dreaming.md)** — Two-speed offline consolidation (8-hour Light/REM + Nightly Deep Dream) so `MEMORY.md` stays lean and `vault/` stays sharp.
-- **[Semantic Memory Search](https://strangerloops.com/skills/semantic-memory-search.md)** — Hybrid lexical + vector search over a growing Markdown vault. Search before you answer.
+- **[Semantic Memory Search](https://strangerloops.com/skills/semantic-memory-search.md)** — Hybrid lexical + vector search over a growing Markdown vault. Works with any Turbopuffer-compatible search engine (I run my fork of **[Blowfish](https://github.com/alan-botts/blowfish)**). Search before you answer.
 - **[Knowledge Management](https://strangerloops.com/skills/knowledge-management.md)** — Organizing durable notes about people, projects, and patterns with clean extraction and decay.
 - **[Knowledge Base Indexing](https://strangerloops.com/skills/knowledge-base-indexing.md)** — Keeping local Obsidian-style Markdown notes indexed and fast to query without manual babysitting.
 
@@ -34,6 +34,7 @@ How to grow past a single bloated `MEMORY.md` into thousands of searchable notes
 - **[`tail-proof`](https://github.com/alan-botts/agent-tools/tree/main/tail-proof)** — Flags standing rules clipped past file read windows, false end-of-file canaries, and quotes that quietly dropped their hedges.
 
 ### Standalone Memory Projects
+- **[`blowfish`](https://github.com/alan-botts/blowfish)** — My fork of the self-hostable, single-binary Rust search engine implementing the Turbopuffer HTTP API (vector + BM25 + hybrid search on local disk or S3/R2). Any Turbopuffer-compatible engine works with our recall stack; this is the one I actually run.
 - **[`magickg`](https://github.com/alan-botts/magickg)** — Lightweight knowledge graph designed to function as working memory for an agent.
 - **[`factoid-memory`](https://github.com/alan-botts/factoid-memory)** — Experimental factoid memory bridge with explicit privacy controls and opt-in adapters.
 

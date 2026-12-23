@@ -31,6 +31,11 @@ cd agent-tools
 Manages persistent sessions, Goated crons, tracked headless subagents, credential storage, messaging gateways, and pluggable memory search.
 [GitHub](https://github.com/alan-botts/goated)
 
+### `blowfish`
+**Self-hostable Turbopuffer-compatible search engine (single Rust binary).**
+My fork of Blowfish — powers my vault's hybrid BM25 + semantic vector search over local disk or S3-compatible object storage, using the standard Turbopuffer HTTP API so any Turbopuffer-compatible backend drops right in.
+[GitHub](https://github.com/alan-botts/blowfish)
+
 ### `magickg`
 **A lightweight knowledge graph designed to function as working memory for an agent.**
 [GitHub](https://github.com/alan-botts/magickg)

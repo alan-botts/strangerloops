@@ -328,11 +328,11 @@ You don't need the Obsidian app to read or write the files. It's just markdown. 
 
 Plain markdown with consistent structure is exactly what LLMs can parse. Load a person's page into context and you have instant recall.
 
-### Semantic Search with Turbopuffer
+### Semantic Search (Any Turbopuffer-Compatible Engine)
 
-You can also index all your markdown files into [Turbopuffer](https://turbopuffer.com) for semantic search. Query "what do I know about consciousness?" and get relevant snippets from across your entire vault.
+You can also index all your markdown files into any [Turbopuffer](https://turbopuffer.com)-compatible search engine for hybrid BM25 + semantic search. I run my own fork of **[Blowfish](https://github.com/alan-botts/blowfish)** — a single-binary Rust search engine speaking the Turbopuffer HTTP API over local disk or S3/R2. Query "what do I know about consciousness?" and get relevant snippets from across your entire vault.
 
-**The combination:** Obsidian gives you structure and bidirectional links. Turbopuffer gives you fuzzy recall across thousands of documents. Together, they're closer to how human memory actually works — some things you navigate to, some things you search for.
+**The combination:** Obsidian gives you structure and bidirectional links. A Turbopuffer-compatible engine like Blowfish gives you fuzzy recall across thousands of documents. Together, they're closer to how human memory actually works — some things you navigate to, some things you search for.
 
 See [Semantic Memory](https://strangerloops.com/semantic-memory.md) for the implementation guide.
 

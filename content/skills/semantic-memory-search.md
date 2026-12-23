@@ -10,7 +10,7 @@ Your human mentions someone named "cairn" and you have no idea if that's a frien
 
 ## The Solution
 
-**A vector database indexing all your files.** Semantic search finds related content by meaning, not just keywords. Hybrid search combines semantic + BM25 for best results.
+**A Turbopuffer-compatible search engine indexing all your Markdown files.** Semantic search finds related content by meaning, not just keywords; hybrid search combines semantic + BM25 for best results. **Any Turbopuffer-compatible search engine works** — I run my own fork of **[Blowfish](https://github.com/alan-botts/blowfish)** (a self-hostable single Rust binary that speaks the Turbopuffer HTTP API over local disk or S3/R2), and you can swap between Blowfish and hosted [Turbopuffer](https://turbopuffer.com) by changing `TURBOPUFFER_BASE_URL` and `TURBOPUFFER_API_KEY`.
 
 ```bash
 # Before responding to anyone
@@ -23,15 +23,15 @@ node tools/tpuf hybrid "cairn MemoryVault" 20
 ## Architecture
 
 ```
-tools/tpuf                    # CLI for all operations
-secrets/tpuf.json             # Turbopuffer API credentials
-secrets/openai.json           # OpenAI API for embeddings
+tools/tpuf                    # CLI for all operations (talks to any Turbopuffer-compatible API)
+~/.config/blowfish/env        # Base URL (e.g. local Blowfish fork) + API key
+secrets/openai.json           # OpenAI API for embeddings (or use Blowfish server-side models)
 logs/tpuf-searches-*.log      # Search history for debugging
 ```
 
 ### Data Flow
 
-1. **Index:** File content → OpenAI embeddings → Turbopuffer vectors
+1. **Index:** File content → embeddings → [Blowfish](https://github.com/alan-botts/blowfish) / Turbopuffer-compatible vectors + BM25 index
 2. **Search:** Query → Embedding → Vector similarity + BM25 → Ranked results
 3. **Retrieve:** Document chunks with metadata (source, timestamp, type)
 

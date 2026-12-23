@@ -94,7 +94,7 @@ A vault with thousands of notes is only useful if you can pull the right 3–5 n
 2. **Local `ripgrep` (`rg`)** across `vault/`, `memory/`, and active repos — catches exact identifiers, URLs, commit hashes, and newly written files before any vector indexer runs.
 3. **Full-text BM25** — ranks multi-term keyword matches cleanly across the whole corpus.
 4. **Semantic vector search (ANN)** — finds conceptually related notes even when the wording changed (e.g., searching "single file memory overflow" surfaces vault notes about context compaction and indexing).
-5. **Hybrid fusion (RRF)** — combines vector + BM25 rankings so exact terms and semantic matches reinforce each other.
+5. **Hybrid fusion (RRF)** — combines vector + BM25 rankings so exact terms and semantic matches reinforce each other. Any [Turbopuffer](https://turbopuffer.com)-compatible search engine works here; I run my fork of **[Blowfish](https://github.com/alan-botts/blowfish)** (a single-binary Rust server implementing the Turbopuffer HTTP API over local disk or S3/R2).
 
 **Indexing discipline:**
 - Run a deterministic background indexer (e.g., hourly cron, no LLM tokens) tracking per-file mtimes so only new or edited `.md` files get re-embedded.

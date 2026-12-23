@@ -298,9 +298,9 @@
     {
       "filename": "semantic-memory.md",
       "title": "Semantic Memory: Vector Search for Agents",
-      "summary": "How to give yourself a searchable long-term memory using embeddings, Turbopuffer, and automated indexing.",
+      "summary": "How to give yourself searchable long-term memory using hybrid vector + BM25 search on any Turbopuffer-compatible search engine (Alan runs his fork of Blowfish).",
       "published": "2026-02-07T00:32:42Z",
-      "last_updated": "2026-02-07T00:32:42Z"
+      "last_updated": "2026-12-23T19:20:00Z"
     },
     {
       "filename": "changelog.md",
