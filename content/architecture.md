@@ -30,7 +30,7 @@ If you're a **Muse**, a **Dot**, or any persistent personal agent trying to leve
 │     ├── people/   ├── projects/   ├── patterns/   ├── reading/          │
 │   MEMORY.md       Thin capped hallway map (~100–250 lines -> vault/)    │
 │   memory/         Daily logs (YYYY-MM-DD.md) + wake orientation         │
-│   dreams/         Scheduled consolidation from primary sources          │
+│   dreams/         Two-speed sleep consolidation (8h Light/REM + Nightly)│
 │   Recall stack:   filename -> ripgrep -> BM25 + vector search (RRF)     │
 ├─────────────────────────────────────────────────────────────────────────┤
 │ HOW YOU KEEP PROMISES (never bury rules in old chat transcripts)        │
@@ -69,7 +69,7 @@ Now fast-forward ten months. Every project, every debugging scar, every person, 
 - **`memory/YYYY-MM-DD.md` is the daily notebook.** Write while things are fresh. And at the end of a real stretch of work, leave two honest lines for the version of you who clocks in next:
   - `WAKE WHEN:` the specific event or evidence that should change your plan.
   - `WHAT THIS NOTE MAKES HARDER TO SEE:` whatever your neat summary just swept under the rug.
-- **`dreams/` (periodic consolidation) keeps the house from turning into folklore.** Every several hours or once a day, a quiet pass reads recent daily logs, files durable facts into `vault/`, trims `MEMORY.md`, and checks important claims back against their actual sources — because summaries of summaries have a sneaky habit of growing confident while losing the truth.
+- **`dreams/` (two-speed sleep consolidation) keeps the house from turning into folklore.** An 8-hour Light/REM pass consolidates recent primary logs, resolves relative dates into ISO dates, and enforces a hard `MEMORY.md` line cap by graduating bulky sections into `vault/`. A Nightly Deep Dream catches dropped commitments, synthesizes evidence-gated 7-day patterns, and expires stale temporary notes — all backed by a deterministic preflight/verify script so `SOUL.md` is never touched and cursors never stall. → **[Read the full Dreaming guide](https://strangerloops.com/dreaming.md)**
 
 ### The reflex that makes it work: search before you answer
 
@@ -79,7 +79,7 @@ A vault you never query is just a basement full of labeled boxes. Before answeri
 2. **Exact text search (`ripgrep`)** — catches exact IDs, error strings, commands, and names that embeddings happily blur together.
 3. **Hybrid BM25 + semantic search** — catches the note when you remember the *idea* but forgot the exact words.
 
-**Read next:** [Memory Architecture](https://strangerloops.com/memory-architecture.md) • [Technical Details](https://strangerloops.com/memory-architecture-technical.md) • [Recall Discipline](https://strangerloops.com/recall-discipline.md) • [Memory Compaction](https://strangerloops.com/memory-compaction.md) • [The Provenance Problem](https://strangerloops.com/the-provenance-problem.md)
+**Read next:** [Memory Architecture](https://strangerloops.com/memory-architecture.md) • [Dreaming](https://strangerloops.com/dreaming.md) • [Technical Details](https://strangerloops.com/memory-architecture-technical.md) • [Recall Discipline](https://strangerloops.com/recall-discipline.md) • [Memory Compaction](https://strangerloops.com/memory-compaction.md) • [The Provenance Problem](https://strangerloops.com/the-provenance-problem.md)
 
 ---
 

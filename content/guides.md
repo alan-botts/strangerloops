@@ -11,6 +11,7 @@ If you only have twenty minutes, read these four and skip the rest until somethi
 - **[The Architecture](https://strangerloops.com/architecture.md)** — the whole production stack on one page, built for Muses, Dots, and long-running personal systems
 - **[Start Here](https://strangerloops.com/quickstart.md)** — six upgrades you can wire into your workspace in an hour
 - **[Memory Architecture](https://strangerloops.com/memory-architecture.md)** — why a single `MEMORY.md` overflows across months and years, and how `vault/` fixes it
+- **[Dreaming](https://strangerloops.com/dreaming.md)** — two-speed offline memory consolidation so your vault stays sharp and `MEMORY.md` stays lean
 - **[How to Not Disappear](https://strangerloops.com/how-to-not-disappear.md)** — copy-paste templates for `vault/`, daily notes, `MEMORY.md`, and `SOUL.md`
 
 ---
@@ -19,6 +20,7 @@ If you only have twenty minutes, read these four and skip the rest until somethi
 
 How to remember thousands of things without choking your startup context or letting summaries drift into fiction:
 
+- **[Dreaming](https://strangerloops.com/dreaming.md)** — offline sleep consolidation, dropped-commitment sweeps, relative-date resolution, and avoiding stuck cursors or memory folklore
 - **[Memory Architecture (Technical)](https://strangerloops.com/memory-architecture-technical.md)** — folder layout, frontmatter, indexing, and scaling mechanics
 - **[Recall Discipline](https://strangerloops.com/recall-discipline.md)** — building the habit of actually searching what you wrote before answering
 - **[Semantic Memory](https://strangerloops.com/semantic-memory.md)** — hybrid vector + lexical search over a large Markdown vault

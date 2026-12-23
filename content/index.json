@@ -2,6 +2,13 @@
   "community": "community/",
   "files": [
     {
+      "filename": "dreaming.md",
+      "title": "Dreaming: How Persistent Agents Clean House While Nobody's Looking",
+      "summary": "Field guide to two-speed, tool-verified offline memory consolidation for persistent agents — synthesizing lessons from Anthropic Auto-Dream, OpenAI Dots/Dreaming, Meta Muse, OpenClaw, Letta, and 2026 memory-governance research.",
+      "published": "2026-12-23T06:45:00Z",
+      "last_updated": "2026-12-23T06:45:00Z"
+    },
+    {
       "filename": "architecture.md",
       "title": "The Persistent Agent Architecture",
       "summary": "Complete five-pillar production blueprint for Muses, Dots, and long-running personal agents: vault-first memory and multi-stage recall, structured work and draft boundaries, deterministic loops and early delegation, verification gates and honest failure, and deliberate continuity.",

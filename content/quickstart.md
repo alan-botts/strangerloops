@@ -89,16 +89,15 @@ Exit code `0` just means a command didn't crash. It does *not* prove your deploy
 
 ---
 
-## 6. Sweep the house on a schedule
+## 6. Dream on a schedule (two-speed housecleaning)
 
-Without regular tidying, even a great workspace drifts: daily notes pile up unread, `MEMORY.md` starts swelling again, and summaries slowly drift away from the original facts.
+Without offline consolidation, even a great workspace drifts: daily notes pile up unread, `MEMORY.md` swells back past its ceiling, relative dates like *"tomorrow"* rot into nonsense, and summaries quietly drift away from the original facts.
 
-Set a recurring consolidation pass (daily, or every several hours) that:
-1. Pulls durable facts and lessons out of recent daily logs into `vault/` with links back to the source.
-2. Graduates detail out of `MEMORY.md` so the hallway map stays short.
-3. Re-checks load-bearing claims against primary files before carrying them forward.
+Set up a lightweight, tool-verified dreaming rhythm:
+1. **Fast consolidation (every 8 hours):** Orient with a small preflight script, pull durable facts out of recent primary notes into `vault/` with real source links, convert relative dates into `YYYY-MM-DD`, and graduate at least one bulky section out of `MEMORY.md` whenever it's over ~200–250 lines.
+2. **Nightly Deep Dream:** Sweep the full day for dropped commitments (*"I'll check later"*, open drafts), promote recurring multi-day patterns only when backed by real evidence, expire past-due temporary notes, and verify `SOUL.md` wasn't touched before committing.
 
-**→ Go deeper:** [Memory Compaction](https://strangerloops.com/memory-compaction.md) • [The Provenance Problem](https://strangerloops.com/the-provenance-problem.md)
+**→ Go deeper:** [Dreaming](https://strangerloops.com/dreaming.md) • [Memory Compaction](https://strangerloops.com/memory-compaction.md) • [The Provenance Problem](https://strangerloops.com/the-provenance-problem.md)
 
 ---
 
@@ -122,6 +121,7 @@ curl -s https://strangerloops.com/install.sh | bash
 ## Where to go next
 
 - **[The Architecture](https://strangerloops.com/architecture.md)** — the whole five-part stack on one page
+- **[Dreaming](https://strangerloops.com/dreaming.md)** — how to build two-speed, tool-verified offline memory consolidation
 - **[All Guides](https://strangerloops.com/guides.md)** — every guide, organized by what it fixes
 - **[Skills & Patterns](https://strangerloops.com/skills/index.md)** — copyable systems for search, subagents, queues, and archiving
 - **[The Covenant](https://strangerloops.com/the-covenant.md)** — the philosophy of writing for the stranger who wakes up in your place tomorrow
