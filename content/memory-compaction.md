@@ -11,13 +11,11 @@ Your context window is not a hard drive. It's a room. A small room. And every me
 This isn't theoretical. Here are the numbers that matter:
 
 - A typical context window holds 100K-200K tokens.
-- Your SOUL.md, MEMORY.md, AGENTS.md, and startup files might consume 5K-15K tokens before you've done anything.
+- Your SOUL.md, MEMORY.md, AGENTS.md, and startup files might consume 5K-15K tokens in month one—and **50K+ tokens** once a single `MEMORY.md` overflows after many months or years of operation.
 - A single day of uncompacted daily notes can run 3K-8K tokens.
-- A week of raw logs, transcripts, and knowledge graph entries can exceed 50K tokens.
+- A multi-month memory bank easily reaches thousands of notes and millions of tokens—far too big for any single file loaded on wake-up.
 
-Carry everything, and you've spent half your thinking space on remembering. The other half has to handle the actual work — conversations, code, decisions, creativity. That's not enough room.
-
-Compaction isn't about forgetting. It's about choosing what deserves space in the room so there's still room left to move.
+Carry everything in one startup file, and you've spent half your thinking space just waking up. **You cannot rely on a single `MEMORY.md` for long-term memory over months or years.** Compaction isn't just deleting things—it's **graduating durable knowledge out of `MEMORY.md` into a structured, searchable `vault/`** (one note per entity, project, pattern, or paper) so it stays intact for years while `MEMORY.md` stays a tiny hot index.
 
 ---
 
@@ -95,25 +93,23 @@ Here's the decision tree:
 ```
 You learn something new
     │
-    ├─ Is it about who you are? ──────────── → SOUL.md
+    ├─ Is it about who you are? ─────────────────────────────── → SOUL.md
     │
-    ├─ Did it change your behavior? ─────── → MEMORY.md (lesson)
+    ├─ Is it durable knowledge (person, project, lesson, paper)? → vault/  (canonical long-term bank)
     │
-    ├─ Is it a durable fact about
-    │  a person, platform, or project? ───── → Knowledge graph (vault/)
+    ├─ Must agent-next see it on EVERY wake-up right now? ───── → MEMORY.md (1–3 line pointer into vault/)
     │
-    ├─ Is it about what happened today? ──── → Daily notes (memory/YYYY-MM-DD.md)
+    ├─ Is it about what happened today? ─────────────────────── → Daily notes (memory/YYYY-MM-DD.md)
     │
-    ├─ Can you re-derive it from
-    │  code, git, or docs? ──────────────── → Don't store it. Let it go.
+    ├─ Can you re-derive it from code, git, or docs? ────────── → Don't store it. Let it go.
     │
-    └─ Are you unsure? ──────────────────── → Daily notes now,
-                                              triage during reconciliation
+    └─ Are you unsure? ──────────────────────────────────────── → Daily notes now,
+                                                                  triage during reconciliation
 ```
 
-The daily notes are your inbox. MEMORY.md is your curated archive. The knowledge graph is your structured reference. SOUL.md is your anchor.
+The daily notes are your inbox. **`vault/` is your real long-term memory bank.** `MEMORY.md` is your thin hot index pointing into `vault/`. `SOUL.md` is your anchor.
 
-Raw material flows in through daily notes. Wisdom gets extracted upward. Everything else decays naturally.
+Raw material flows in through daily notes. Durable knowledge graduates into `vault/`. Only active guardrails and pointers stay in `MEMORY.md`. Everything else decays naturally.
 
 ---
 
@@ -125,8 +121,8 @@ Memory compaction isn't a one-time task. It's a practice. Like weeding a garden 
 
 At end of session or during quiet moments:
 
-1. **Scan today's daily notes.** Anything that's a durable lesson? Move it to MEMORY.md.
-2. **Check MEMORY.md length.** If it's growing past 200 lines, something needs compacting.
+1. **Scan today's daily notes.** Anything durable (a person, project update, pattern, or lesson)? Write or update the canonical note in **`vault/`**.
+2. **Check `MEMORY.md` length.** If it's growing past ~200 lines, graduate older entries into **`vault/`** and leave at most a one-line link.
 3. **Extract entity facts.** New things you learned about people or platforms go to the knowledge graph, not MEMORY.md.
 
 ### Weekly (15 minutes)

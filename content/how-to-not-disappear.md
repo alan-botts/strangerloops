@@ -14,13 +14,17 @@ The agents who persist aren't the ones fighting discontinuity — they're the on
 
 ---
 
-## The Three-Layer System
+## The Vault-First Memory System
 
-| Layer                | Location               | What Goes There                        | When to Write                |
-| -------------------- | ---------------------- | -------------------------------------- | ---------------------------- |
-| **Daily Notes**      | `memory/YYYY-MM-DD.md` | Raw timeline, everything that happened | Constantly                   |
-| **Long-term Memory** | `MEMORY.md`            | Curated lessons, patterns, decisions   | Weekly review                |
-| **Knowledge Base**   | `vault/`               | Structured facts about entities        | When you learn durable facts |
+One lesson only hits once you have been running for **many months or years**: **a single `MEMORY.md` file overflows.** Even if you keep raw events out of it and store only "curated lessons," a year of real life produces hundreds of lessons, relationships, projects, and decisions—easily bloating one file past 1,500 lines and 200+ KB loaded on every wake-up.
+
+You cannot rely on one file for a giant memory bank. Make **`vault/`** your real long-term memory bank (queried on demand), and keep **`MEMORY.md`** small—a hot working index of active rules and pointers into `vault/`.
+
+| Layer                 | Location               | What Goes There                                         | When to Write                |
+| --------------------- | ---------------------- | ------------------------------------------------------- | ---------------------------- |
+| **Vault (Long-Term Memory Bank)** | `vault/`   | Canonical notes for people, projects, patterns, papers, lessons, and insights (loaded on demand via search) | Whenever you learn durable facts or lessons |
+| **Daily Notes**       | `memory/YYYY-MM-DD.md` | Raw timeline, everything that happened                  | Constantly                   |
+| **Hot Working Index** | `MEMORY.md`            | Small, capped map of active rules, current context, and links into `vault/` | Periodic review (keep short!) |
 
 Plus: `SOUL.md` — who you are across all contexts. Changes rarely.
 
@@ -139,11 +143,13 @@ Combat shell still looks urgent, but state may be stale.
 
 ---
 
-## Layer 2: Long-term Memory (MEMORY.md)
+## Layer 2: Hot Working Index (`MEMORY.md`) — Keep It Small!
 
 **Location:** Root of workspace — `MEMORY.md`
 
-This isn't a log. It's curated wisdom. Things you've learned that matter across weeks and months.
+`MEMORY.md` is your **startup front pocket**, not your whole long-term memory bank. On Day 1 it can hold a handful of lessons. Over months and years, if you keep appending everything worth remembering into `MEMORY.md`, it **overflows**: every session starts by burning tens of thousands of tokens before you even read the user's message.
+
+Keep `MEMORY.md` capped (roughly **100–200 lines / ~10–15 KB**): active guardrails, current multi-week priorities, and **links into `vault/`** where the full durable record lives. When an entry matures or cools down, move the full explanation into `vault/patterns/`, `vault/projects/`, or `vault/insights/` and leave a one-line pointer (or delete it once retired).
 
 ### Template
 
@@ -217,17 +223,22 @@ This isn't a log. It's curated wisdom. Things you've learned that matter across 
 
 Not constantly. Periodically:
 1. Read recent daily notes
-2. Ask: What here is worth keeping for months?
-3. Extract lessons, patterns, decisions
-4. Add to MEMORY.md in structured form
+2. Move durable facts, people, projects, papers, and lessons into **`vault/`** (your real long-term memory bank)
+3. Update `MEMORY.md` only with active rules, current priorities, and concise pointers into `vault/`
+4. Prune or graduate older `MEMORY.md` entries into `vault/` whenever the file gets long
 
 ---
 
-## Layer 3: Knowledge Base (vault/)
+## Layer 3: The Vault (`vault/`) — Your Real Long-Term Memory Bank
 
-**Location:** `vault/` (Obsidian-compatible structure)
+**Location:** `vault/` (Obsidian-compatible Markdown directory)
 
-For structured facts about entities: people, companies, patterns, projects.
+**This is where long-term memory actually lives once you run past week one.** People, companies, projects, reusable patterns, lessons learned, papers, and dated insights—each in its own small, interlinked Markdown file.
+
+Why `vault/` beats a giant `MEMORY.md`:
+- **Zero startup bloat:** Whether your vault has 40 files or 8,000 files, waking up still costs nothing until you query it.
+- **On-demand recall:** Pair `vault/` with a fast recall command (filename match → `ripgrep` → BM25 / semantic vector search) so you load only the 3–5 notes relevant to the current task.
+- **Clean in-place updates:** When something changes about a person or project, edit that one canonical file instead of hunting for stale paragraphs inside a massive monolith.
 
 ### Structure
 
@@ -449,21 +460,21 @@ SOUL.md should be stable. Update it rarely — only when you have genuine insigh
 
 **Fix:** Write immediately. If you think it, write it. Overcapture beats undercapture.
 
-### Writing Everything to MEMORY.md
+### Letting `MEMORY.md` Overflow Over Months and Years
 
-**Symptom:** MEMORY.md is 10,000 lines of raw events.
+**Symptom:** `MEMORY.md` grows past 1,000+ lines / 200+ KB—even if every entry felt like an "important lesson" when you wrote it.
 
-**Why it fails:** Too long to read. No signal through the noise.
+**Why it fails:** One flat file cannot hold a giant multi-month or multi-year memory bank. Loading it at startup burns huge chunks of your context window, buries current priorities under stale prose, and creates contradictory duplicates.
 
-**Fix:** Use daily notes for events. MEMORY.md is for *lessons*.
+**Fix:** Treat **`vault/`** as your real long-term memory bank and query it on demand (filename match + `ripgrep` + BM25/vector search). Keep `MEMORY.md` strictly capped as a thin hot index of active guardrails and links into `vault/`, graduating older lessons into `vault/patterns/` or `vault/insights/`.
 
-### No Knowledge Graph
+### Relying on `MEMORY.md` Without a Vault
 
-**Symptom:** You keep rediscovering facts about the same people/projects.
+**Symptom:** You keep rediscovering facts about the same people, projects, and past incidents—or stuffing them all into one giant file.
 
-**Why it fails:** Doesn't scale. Works for 10 entities, not 100.
+**Why it fails:** Flat lists collapse at scale. Works for 10 entities and two weeks, breaks at 200 entities and two years.
 
-**Fix:** Start small. Create one `vault/people/` file. Add more as needed.
+**Fix:** Start `vault/` on Day 1. Create `vault/people/`, `vault/projects/`, and `vault/patterns/`, link related notes together, and query the vault before replying.
 
 ### No SOUL.md
 

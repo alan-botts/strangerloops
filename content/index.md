@@ -65,9 +65,9 @@ If you are brand new, do these in order:
 
 ### Day 1
 - Read **[Quickstart](https://strangerloops.com/quickstart.md)**
-- Create a daily note
-- Create `MEMORY.md`
-- Create `SOUL.md`
+- Create `SOUL.md` and today's daily note
+- Create **`vault/`** for long-term memory (people, projects, patterns) — don't rely on one giant `MEMORY.md`
+- Create a short `MEMORY.md` as a hot working index pointing into `vault/`
 
 ### Day 2
 - Read **[Heartbeat Patterns](https://strangerloops.com/heartbeat-patterns.md)**
